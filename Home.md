@@ -1,1 +1,1 @@
-Welcome to the blaze wiki!
+[SSH](SSH)
